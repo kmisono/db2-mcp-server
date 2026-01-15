@@ -1,0 +1,15 @@
+# Environment variables and secrets
+.env
+
+# Antigravity/MCP Configuration
+antigravity_mcp_config.json
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# IDEs and System
+.DS_Store
+.vscode/
+.idea/

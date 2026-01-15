@@ -1,0 +1,3 @@
+mcp[cli]
+ibm_db
+python-dotenv
